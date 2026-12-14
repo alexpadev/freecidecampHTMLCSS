@@ -1,0 +1,39 @@
+body {
+  background-color:lightblue;
+  font-family:sans-serif;
+}
+
+ul {
+  background-color:white;
+  border-radius:10px;
+  padding: 30px 0px 30px 40px;
+  line-height:0.5;  
+}
+
+h1 {
+  color:white;
+}
+
+a {
+  text-decoration:none;
+}
+
+a:link {
+  color:purple;
+}
+
+a:visited {
+  color:pink;
+}
+
+a:hover {
+  color:blue;
+}
+
+a:focus {
+  outline: 2px solid red;
+}
+
+a:active {
+  color:yellow;
+}
